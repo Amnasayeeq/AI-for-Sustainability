@@ -1,5 +1,3 @@
-# AI-for-Sustainability
-End-to-End Data Science Project 
 # AI for Sustainability: Predicting a Lifestyle Carbon Footprint
 
 B198 End-to-End Data Science Project, Gisma University of Applied Sciences
@@ -9,7 +7,7 @@ Author: [Your name]
 
 ## Project summary
 
-Many people want to lower their carbon footprint but do not know which habits matter most. This project builds a pipeline that estimates a person's monthly carbon footprint from lifestyle answers (transport, flights, diet, home energy, shopping, waste) and compares simple and flexible models.
+Many people want to lower their carbon footprint, but they don't know which habits matters the most. This project builds a pipeline that estimates a person's monthly carbon footprint from lifestyle answers (transport, flights, diet, home energy, shopping, waste) and compares simple and flexible models.
 
 **Research question:** Do tree-based models (random forest, gradient boosting) predict an individual's calculated carbon footprint significantly better than a linear regression baseline?
 
@@ -53,28 +51,7 @@ The dataset is **synthetic**. The emissions column was calculated by the dataset
 
 The what-if scenarios are responses of a model of a synthetic calculator. They are not measured savings.
 
-## Repository structure
-
-```
-.
-├── README.md
-├── requirements.txt
-├── data/
-│   ├── Carbon Emission.csv      # dataset (CC0)
-│   └── README.md                # data source notes
-├── notebooks/
-│   └── Carbon_Footprint_Project.ipynb   # full analysis, run top to bottom
-├── src/                         # script version of the pipeline (optional)
-│   ├── data.py
-│   ├── models.py
-│   ├── evaluate.py
-│   └── recommend.py
-├── tests/
-│   └── test_data.py
-└── results/                     # saved metrics and figures
-```
-
-Keep only the folders you actually uploaded. The notebook is the main deliverable.
+-
 
 ## How to run
 
@@ -83,7 +60,7 @@ Click the Colab badge above, then choose **Runtime > Run all**. It takes about 3
 
 ### Option 2: Locally
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git clone ' [https://github.com/YOUR_USERNAME/YOUR_REPO.git](https://github.com/Amnasayeeq/AI-for-Sustainability)'
 cd YOUR_REPO
 pip install -r requirements.txt
 jupyter notebook notebooks/Carbon_Footprint_Project.ipynb
