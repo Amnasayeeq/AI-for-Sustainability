@@ -51,7 +51,7 @@ The dataset is **synthetic**. The emissions column was calculated by the dataset
 
 The what-if scenarios are responses of a model of a synthetic calculator. They are not measured savings.
 
--
+
 
 ## How to run
 
