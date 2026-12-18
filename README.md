@@ -1,9 +1,9 @@
 # AI for Sustainability: Predicting a Lifestyle Carbon Footprint
 
 B198 End-to-End Data Science Project, Gisma University of Applied Sciences
-Author: [Your name]
+Author: Amna
 
-[![Open In Colab](https://colab.research.google.com/drive/1jaXozGWtaVT5lKXo771w2jnLIR-5Esp0#scrollTo=93c47502)
+[![Open In Colab]( https://colab.research.google.com/drive/1jaXozGWtaVT5lKXo771w2jnLIR-5Esp0#scrollTo=93c47502)
 
 ## Project summary
 
