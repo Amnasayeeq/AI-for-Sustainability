@@ -20,7 +20,6 @@ The dataset is **synthetic**. The emissions column was calculated by the dataset
 - **Name:** Individual Carbon Footprint Calculation
 - **Author:** Mesut Duman (Kaggle)
 - **URL:** https://www.kaggle.com/datasets/dumanmesut/individual-carbon-footprint-calculation
-- **License:** CC0 (public domain)
 - **Size:** 10,000 rows, 20 columns, target `CarbonEmission` in kg CO2e per month
 
 ## Method
