@@ -3,7 +3,7 @@
 B198 End-to-End Data Science Project, Gisma University of Applied Sciences
 Author: [Your name]
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPO/blob/main/notebooks/Carbon_Footprint_Project.ipynb)
+[![Open In Colab](https://colab.research.google.com/drive/1jaXozGWtaVT5lKXo771w2jnLIR-5Esp0#scrollTo=93c47502)
 
 ## Project summary
 
@@ -94,6 +94,4 @@ The written report (PDF, under 3,000 words) is submitted separately on Canvas.
 - Pedregosa, F. et al. (2011). Scikit-learn: Machine learning in Python. *JMLR*, 12, 2825-2830. https://jmlr.org/papers/v12/pedregosa11a.html
 - Wynes, S. and Nicholas, K. A. (2017). The climate mitigation gap: education and government recommendations miss the most effective individual actions. *Environmental Research Letters*, 12, 074024. https://doi.org/10.1088/1748-9326/aa7541
 
-## License
 
-Code: add a license of your choice (for example MIT). Data: CC0, see `data/README.md`.
